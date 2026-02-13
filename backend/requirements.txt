@@ -1,0 +1,25 @@
+# Core
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database
+sqlalchemy
+# psycopg2-binary  # PostgreSQL - commented out for SQLite
+# OR pymysql     # MySQL
+alembic
+
+# Authentication & Security
+PyJWT
+Werkzeug
+python-dotenv
+
+# Validation
+pydantic
+pydantic-settings
+email-validator
+
+# Optional
+# redis  # Uncomment if needed for caching/sessions
+# fastapi-cache2  # Uncomment if needed for caching
+# slowapi  # Uncomment if needed for rate limiting
