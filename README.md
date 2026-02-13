@@ -15,6 +15,26 @@ A full-stack task management application with authentication and role-based acce
 - Secure JWT-based authentication
 - Responsive web interface
 
+## Demo Screenshots
+
+The following screenshots demonstrate the key features of the application:
+
+### Login Interface
+![Login Screen](img/login_screen.png)
+*Secure login with role-based access options (Admin/User/HR Demo)*
+
+### Dashboard
+![Dashboard](img/dashboard.png)
+*Personalized dashboard for managing tasks and viewing profile information*
+
+### Task Management
+![Task List](img/task_list.png)
+*View and manage your current list of trading tasks*
+
+### Creating a Task
+![Create Task](img/create_task.png)
+*Interface for creating new tasks with priority settings*
+
 ## Tech Stack
 
 ### Backend
